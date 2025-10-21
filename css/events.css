@@ -1,0 +1,12 @@
+.event-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+.event {
+    padding: 1rem;
+    border: 1px solid var(--brown);
+    border-radius: 6px;
+    background: rgba(20,15,10,0.8);
+}
+.event h3 { color: var(--gold); margin-bottom: 0.5rem; }

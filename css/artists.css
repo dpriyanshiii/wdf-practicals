@@ -1,0 +1,16 @@
+.artist-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 2rem;
+}
+.artist-card {
+    text-align: center;
+}
+.artist-card img {
+    width: 100%;
+    height: 220px;
+    border-radius: 8px;
+    object-fit: cover;
+    border: 1px solid var(--brown);
+}
+.artist-card h3 { margin: 0.8rem 0; color: var(--gold); }
